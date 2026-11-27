@@ -1,0 +1,2 @@
+Hello I am learning file handling.
+5 789 90.678986 i ty 
